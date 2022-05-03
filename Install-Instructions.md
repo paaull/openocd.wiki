@@ -34,6 +34,7 @@ include(${ZEPHYR_BASE}/boards/common/jlink.board.cmake)
 ```
 Add OpenOCD config:
 ```
+mkdir zephyrproject/zephyr/boards/arm/nrf9160dk_nrf9160/support
 vim ~/zephyrproject/zephyr/boards/arm/nrf9160dk_nrf9160/support/openocd.cfg
 ```
 ```
