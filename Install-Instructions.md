@@ -7,8 +7,8 @@ git clone git@github.com:paaull/openocd.git
 cd openocd
 ./bootstrap
 ./configure --enable-stlink --disable-werror --disable-gccwarnings --disable-wextra
-# may need to remove "-Werror" from openocd/Makefile
 make -j4
+# may need to remove "-Werror" from `openocd/Makefile` if it fails due to some warnings...
 sudo make install
 ```
 
