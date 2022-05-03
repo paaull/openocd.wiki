@@ -4,6 +4,7 @@ Untested, but it should be something along the lines of...
 ```
 sudo apt-get install libusb-1.0-0-dev
 git clone git@github.com:paaull/openocd.git
+cd openocd
 ./bootstrap
 ./configure --enable-stlink --disable-werror --disable-gccwarnings --disable-wextra
 # may need to remove "-Werror" from openocd/Makefile
@@ -34,7 +35,7 @@ include(${ZEPHYR_BASE}/boards/common/jlink.board.cmake)
 ```
 Add OpenOCD config:
 ```
-mkdir zephyrproject/zephyr/boards/arm/nrf9160dk_nrf9160/support
+mkdir ~/zephyrproject/zephyr/boards/arm/nrf9160dk_nrf9160/support
 vim ~/zephyrproject/zephyr/boards/arm/nrf9160dk_nrf9160/support/openocd.cfg
 ```
 ```
